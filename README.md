@@ -12,7 +12,7 @@ fully deterministic: every run writes the exact same bytes.
 
 ## The bio
 
-> I eat socks, chase dust bunnies, and bump into every wall — but I always come back to my dock. Swipe right and I'll clean up real nice.
+> I eat socks, chase dust bunnies, and bump into every wall twice — but I always come back to my dock. Swipe right and I'll clean up real nice.
 
 ## Run
 
